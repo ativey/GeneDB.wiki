@@ -12,7 +12,16 @@ The existing tests are as obsolete as the codebase itself. So we'll going to bre
 * Fix imports
 * Fix logging
 * Add missing JARS conservatively
+* Comment out XStream code - use Jackson if still necessary
 * Fix Lucene code due to API changes
 * Fix some Hibernate code - not all as some can be deleted
 4. Move in web content
 
+
+
+
+### XStream references
+org.genedb.top.web.mvc.model.FeatureDTO
+org.genedb.top.web.mvc.model.FeatureCvTermDTO
+org.genedb.top.web.mvc.model.DbXRefDTO
+org.genedb.top.web.mvc.model.TranscriptDTO
